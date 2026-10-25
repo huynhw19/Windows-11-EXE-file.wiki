@@ -1,0 +1,1 @@
+You also need to run in administrator to work. Administrator can take control of this apps so make sure you run in administrator. For some files, you will automatically run in administrator to work.
